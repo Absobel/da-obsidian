@@ -55,12 +55,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "README.md",
+                "file": "About.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "README"
+              "title": "About"
             }
           }
         ]
@@ -221,6 +221,7 @@
   },
   "active": "6fef28214c540d15",
   "lastOpenFiles": [
+    "About.md",
     "README.md",
     "TODO.md",
     "In Game Lore/Places/Temuair/Cities/Undine/Undine Black Magic Master.md",
@@ -249,7 +250,6 @@
     "In Game Lore/Characters/In game NPCs/Muhsin.md",
     "In Game Lore/Quests/Event/October/Event - Zombie Slayer.md",
     "In Game Lore/Characters/In game NPCs/Archetypes/White Magic Master/Bertil.md",
-    "In Game Lore/Quests/Repeatable Quests/Daily/Quest - Mother's Love.md",
     "Assets/Gigean.png",
     "In Game Lore/Places/Temuair/Cities/Mileth/Mileth Crypt",
     "In Game Lore/Places/Temuair/House Macabre",
