@@ -24,7 +24,7 @@ Tell me about you
 
 > 17th Natesh  [[Tirtha Chandi]]. Rebels of the [[Ford]]. Mukul society is a unified river. The [[Tirtha Chandi]] left the society en masse. They would not make the [[Tulsi Mela]] sacrifice to [[Natesh]].
 
-> 23rd Natesh   [[Matrika]] sacrificed herself. Matrika sacrificed herself os that the Mukul may later have a savior from the five gods ~={orange}(which?)=~ and the horror.
+> 23rd Natesh   [[Danaan|Matrika]] sacrificed herself. Matrika sacrificed herself os that the Mukul may later have a savior from the five gods ~={orange}(which?)=~ and the horror.
 
 > 23rd Natesh   [[Great Ratri Mela]]. We make the greatest Tulsi sacrifice ceremony in this generation.
 

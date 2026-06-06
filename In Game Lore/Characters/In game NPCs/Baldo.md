@@ -19,5 +19,5 @@ TODO
 TODO
 
 *quest exclusive*
-"[[Oren Tomb|Oren Tombs]]"
+"[[Oren Tombs]]"
 [[Quest - Arsaidh Aon]]

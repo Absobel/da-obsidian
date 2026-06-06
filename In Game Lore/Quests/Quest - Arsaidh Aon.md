@@ -65,7 +65,7 @@ At [[Crypt Chief Room]]
 > Who is this lord you ask? Hehe, have so many forgotten him already? He was one of the lords that formed the [[League of Darkness]] with Lord [[Tenes]]. His name was Lord [[Feasgar (Lord)|Feasgar]].
 > He later became king of his own kingdom and named it after himself. 
 > "The [[League of Darkness|League]] and outsiders divided [[Temuair]] into ten kingdoms, beginning the [[Dark Ages]]."
-> [[Loures]], [[Mileth]], [[Rucesion]], [[Piet]], [[Abel]], [[Suomi]], [[Tagor]], [[Undine]], and [[Oren Island|Oren]], that is only nine...
+> [[Loures]], [[Mileth]], [[Rucesion]], [[Piet]], [[Abel]], [[Suomi]], [[Tagor]], [[Undine]], and [[Oren]], that is only nine...
 > He aided [[Tenes]] in the war against [[Ainmeal]]. After the battle was lost, he returned to his kingdom to find it completely abandoned.
 > Without aging he sat on his throne, in in his empty castle, in his empty [[Feasgar|kingdom]]... for hundreds of deochs. No one really knew the magic behind his youth.
 > It is likely the head of [[arsaidh aon]] is at [[Feasgar (Lord)|Feasgar]]'s castle. Unfortunately records of its location has been lost for a long time now.
@@ -78,11 +78,11 @@ At [[Crypt Chief Room]]
 > Maybe one of them leads to [[Feasgar]]. But I believe all of his belongings have been buried with him, in his tomb.
 > [[King Oren]] would most assuredly not allow anyone to desecrate the tomb of one of his ancestors.
 > I understand this missing statue is important, but I will not risk my own neck to ask this of the [[King Oren|King]].
-> You will just have to find another way. You should probably talk to someone who knows the lower levels of [[Oren Island|Oren]].
+> You will just have to find another way. You should probably talk to someone who knows the lower levels of [[Oren]].
 
 [[Baldo]]
-"[[Oren Tomb|Oren Tombs]]"
-> You want to venture into the [[Oren Tomb|Oren Tombs]]? What business do you have going there?
+"[[Oren Tomb (Map)|Oren Tombs]]"
+> You want to venture into the [[Oren Tombs]]? What business do you have going there?
 > You're not a tomb raider are ya? You [[Aislings]] have a love for rare items and such. [[King Oren]] would behead me if he knew I let you into the tombs.
 > But I am one to take a bribe now and then. One million gold coins is something I can risk beheading for.
 > 

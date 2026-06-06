@@ -2,7 +2,7 @@
 dg-publish: true
 ---
 [[Mehadi Entrance]]
-[[Mileth|Mileth Village]]
+[[Mileth Village]]
 [[Astrid]]
 [[East Woodlands]]
 [[Pravat Cave]]

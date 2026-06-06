@@ -13,7 +13,7 @@ dg-publish: true
 > To get your lengthy locks under control, you require something to hold strong. Two pieces of [[Raw Wax|raw wax]] melted with a [[fior srad|fior]] will create the strongest product for taming those tresses.
 
 "Wavy"
-> If bouncy curls and sweeping waves are what you desire, seek out these ingredients: First gather one piece of [[Wolf skin|wolf skin]] to tear into strops and wrap your locks around. Then one [[fior srad]] and one [[fior athar]]. Mix them together, and release the hot air over your hair, for beautiful curls most fair.
+> If bouncy curls and sweeping waves are what you desire, seek out these ingredients: First gather one piece of [[Wolf's Skin|wolf skin]] to tear into strops and wrap your locks around. Then one [[fior srad]] and one [[fior athar]]. Mix them together, and release the hot air over your hair, for beautiful curls most fair.
 
 "Ponytail"
 > A small ponytail makes for a very modest hairstyle. To tie your hair back you need a lovely bow, weaved of five pieces of [[Spider silk|spider  s silk]].

@@ -1,7 +1,7 @@
 ---
 dg-publish: true
 ---
-*[[Candy Treats]] appear in [[Mileth|Mileth Village]], [[Suomi|Suomi Village]], [[Piet|Piet Village]], [[Rucesion|Rucesion Village]], [[Tagor|Tagor Village]] or [[Undine|Undine Village]]*
+*[[Candy Treats]] appear in [[Mileth Village]], [[Suomi Village]], [[Piet Village]], [[Rucesion Village]], [[Tagor Village]] or [[Undine Village]]*
 
 [[Frida]]
 "Candy Treats"

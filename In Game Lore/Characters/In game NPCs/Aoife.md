@@ -1,7 +1,7 @@
 ---
 dg-publish: true
 ---
-Located in [[Temple of Choosing|Path Reception]]
+Located in [[Path Reception|Path Reception]]
 
 ### Dialogues
 

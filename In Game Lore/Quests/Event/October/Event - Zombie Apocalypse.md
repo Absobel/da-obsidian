@@ -1,7 +1,7 @@
 ---
 dg-publish: true
 ---
-Kill [[Walking Zombies]] in [[Mileth]], [[Undine]], [[Abel]], [[Piet]], [[Tagor]], [[Suomi]], [[Rucesion]] or [[House Macabre]] until you have : [[Zombie TIbia]], [[Zombie Femur]], [[Zombie Ribs]], [[Zombie Radius]], [[Zombie Ulna]], [[Zombie Humerous]], [[Zombie Clavical]], [[Zombie Pelvis]], [[Zombie Skull]], and [[Zombie Fibula]]
+Kill [[Walking Zombies]] in [[Mileth Village]], [[Undine Village]], [[Abel Port]], [[Piet Village]], [[Tagor Village]], [[Suomi Village]], [[Rucesion Village]] or [[Road to House Macabre]] until you have : [[Zombie TIbia]], [[Zombie Femur]], [[Zombie Ribs]], [[Zombie Radius]], [[Zombie Ulna]], [[Zombie Humerous]], [[Zombie Clavical]], [[Zombie Pelvis]], [[Zombie Skull]], and [[Zombie Fibula]]
 
 [[In Game Lore/Characters/In game NPCs/Dislaidir]]
 *out loud*

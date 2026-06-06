@@ -1,6 +1,8 @@
 ---
 dg-publish: true
 ---
+((See [[Goblin War]]))
+
 [[Dealos]]
 > Greetings soldier, welcome to base camp, I am Captain [[Dealos]]. The [[Goblins]] have declared war on all [[Aislings]]. Although their intentions are unclear, we [[Mundanes|mundanes]] believe they want to take over a town in [[Temuair]].
 > The [[Goblins]] have already gathered their troops in a large grass field not too far from this camp. This battle can only be fought with the strongest [[Aislings]] of [[Temuair]].

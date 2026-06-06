@@ -1,7 +1,7 @@
 ---
 dg-publish: true
 ---
-Located in [[Suomi|Suomi Village]]
+Located in [[Suomi Village]]
 
 
 ~={orange}What is his purpose? Reports from Loures?=~

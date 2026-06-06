@@ -1,7 +1,8 @@
 ---
 dg-publish: true
 ---
-[[Loures Castle]] - in a chamber Second floor
+TODO : which one
+[[Loures Castle (Map)]] - in a chamber Second floor
 
 
 [[Quest - Cap of Danaan]]

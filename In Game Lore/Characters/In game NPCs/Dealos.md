@@ -1,7 +1,7 @@
 ---
 dg-publish: true
 ---
-Located in [[Grass Field|Base Camp]]
+Located in [[Base Camp|Base Camp]]
 
 [[Quest - Soldier of the Goblin War]]
 

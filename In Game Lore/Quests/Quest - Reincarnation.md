@@ -90,7 +90,7 @@ dg-publish: true
 > > Thank you for your donation. Now on to the next favor.
 > 
 > There are two [[Mundanes]] in [[Temuair]] who love each other very much. The problem is one does not know the other is alive, and the other wants to keep it this way.
-> We are speaking of [[Alane]], the [[Oren Island|Oren]] jeweler. She thought her fiancee, [[Muhsin]], was killed by thieves, but apparently that was not the case. He is very much alive in [[Mileth]]. For some reason he refuses to confront [[Alane]].
+> We are speaking of [[Alane]], the [[Oren]] jeweler. She thought her fiancee, [[Muhsin]], was killed by thieves, but apparently that was not the case. He is very much alive in [[Mileth]]. For some reason he refuses to confront [[Alane]].
 > Your task is to somehow reunite these two lovers.
 
 [[Muhsin]]
@@ -104,7 +104,7 @@ dg-publish: true
 [[Alane]]
 "About [[Muhsin]]"
 > What? You say [[Muhsin]] is alive? Liar!!! How can he be alive all this time?! Why would he not come see me?1?
-> Get out of my shop before I call the [[Oren Island|Oren]] guards!!!
+> Get out of my shop before I call the [[Oren]] guards!!!
 > 
 > "Wait, come with me to [[Mileth]]"
 > > I will not leave my store unattended for some wild goose chase.
@@ -120,7 +120,81 @@ dg-publish: true
 > She didn't believe you? Good, now mind your own business and leave us alone.
 > It seems she still cares for me, that is good to know. It is as shame she never saw the ring, it was a beautiful engagement ring, it was a replica of a ring from the days of [[Hy-brasyl]].
 
-TODO
+[[Alane]]
+"About [[Muhsin]]"
+> So where's this proof of yours?
+> 
+> "I don't have any."
+> *ends discussion*
+> 
+> "I have the engagement ring"
+> *if not*
+> > What ring?
+> *if true*
+> > ((You will lose the ring if you continue.))
+> > How could this be...this is it. This is the ring the merchant described to me.
+> > It is truly amazing you were able to find this ring, but I'm still hesitant to believe that [[Muhsin]] is still alive.
+> > Maybe someday, I will visit [[Mileth]], where you say [[Muhsin]] is staying.
+
+*if talked again*
+\[((Talk to [[Muhsin]] first))]
+*no need to talk to the guy since it just loops again*
+
+[[Maeveen]]
+"Acolyte Conspiracy"
+> Ah, I see you have brought [[Alane]] and [[Muhsin]] one step closer to being together again.
+> I have consulted with the [[Deoch]] temple. They tell me they are in possession of a seed, the seed of [[Light|light]]. I don't understand the importance of this seed and what it has to do with the [[Sgrios]] temple.
+> I have placed a good word of you at the [[Deoch]] temple, I suggest you go there to learn more of what is going on.
+
+[[Vivianne]]
+"Acolyte Conspiracy"
+> You must be the [[Aislings|Aisling]] [[Maeveen]] spoke of. I will explain everything to you, but first, you must prove your allegiance to us.
+> We ask that you help with the revival of [[Aislings]] during battle. Here is a special potion, use it to revive 10 [[Aislings]] when they are nearing death.
+
+*gives a [[Deoch Potion]]*
+
+*if talked to again*
+> We ask that you help with the revival of [[Aislings]] during battle
+
+~={orange}this adds to the theory that it's a specific group in the Deoch and Sgrios temple that wanna do weird things with seeds. They don't trust their own Priests, they need to see if I'm willing to obey their orders without questioning or without telling the rest of the temple, to see if they can tell me about their plans=~
+
+*after doing that*
+> Excellent. You have done well. Now I will explain everything.
+> One would suspect that it was the [[Deoch]] temple that started this all, but no, it was the [[Sgrios]] temple.
+> It seems [[Sgrios]] has always wanted more than just feed off the dead. He plans to bring decay and destruction to the living as well. For a long time now the [[Sgrios]] temple has been trying to awaken [[Chadul]]. This was recently confirmed by our spies within the temple.
+> But awakening the ultimate darkness is no easy task. All of their attempts have failed, until recently.
+> Through extensive research in botany, combined with the power of the four [[Elements|elements]], and many prayers to [[Sgrios]], they created the seed of [[Darkness|darkness]].
+> They have already planted this seed many Deochs ago, hoping it would grow into a sufficient host for [[Chadul]], a portal to our world.
+> The [[Deoch]] temple could not allow this. So through our spies, we were able to imitate their process and create our own seed to reincarnate [[Danaan]].
+> The seed has been planted and it is almost fully grown. To be honest, we cannot tell if our tree is the reincarnation of [[Danaan]]. And we do not know if [[Sgrios]]'s tree is [[Chadul]].
+> We have one final task for you, in return you will receive something of great value.
+> Whether their experiment to revive [[Chadul]] was successful or not, we would like you to... intervene and ensure their failure.
+> Here is a special vial that we would like you to pour at the roots of this tree of darkness.
+> Our spies tell us the [[Chadul]] tree is located somewhere in [[House Macabre]]. Look for a hole in the ground, with shovels to the north and south, and a pile of skulls to the east. May [[Danaan]] be with you.
+> *repeating if asked again*
+
+*Go to [[Tree of Darkness]]*
+*Can't cast [[Spells]] there*
+\[You have been killed by the tree]
+*and sends home*
+
+[[Vivianne]]
+> I see you are having difficulty getting to the tree. I predicted you would have problems. Here is a shield that will help you, it is believe to have been blessed by [[Danaan]].
+
+*gives [[Light Shield]]*
+*go to [[Tree of Darkness]] again and do the thing*
+\[You took too long] *if you take too long*
+[[Tree]]
+> You put the contents of the vial onto the roots of the tree.
+
+*gets tp to [[Road to House Macabre]]* 
+
+[[Vivianne]]
+> I see you were successful in your mission. Hopefully that will slow down [[Sgrios]]' futile attempt to bring back [[Chadul]].
+> Here is your reward.
+
+*gives a [[Rest Cloak]]*
+
 ### Reincarnation of [[Chadul]]
 
 TODO

@@ -49,7 +49,7 @@ dg-publish: true
 > From the looks of the tracks, it could be big enough probably to even swallow a man. Anyway, there is no treasure here.
 > But, I did find something. It looks like a pendant of some sort. Here, take a look.
 > I wasn't interested in that kind of "treasure", so you can have it.
-> I believe someone in [[Oren Island|Oren]], an expert in such things can help you.
+> I believe someone in [[Oren]], an expert in such things can help you.
 
 [[EarthSpirit]]
 > TODO

@@ -1,6 +1,6 @@
 {
   "collapse-filter": false,
-  "search": "-file:TODO ",
+  "search": "",
   "showTags": false,
   "showAttachments": false,
   "hideUnresolved": false,
@@ -36,7 +36,7 @@
       }
     },
     {
-      "query": "path:\"In Game Lore/Characters\"  -path:\"In Game Lore/Characters/Gods\"  ",
+      "query": "path:\"In Game Lore/Characters/In game NPCs\"  ",
       "color": {
         "a": 1,
         "rgb": 16764145
@@ -60,7 +60,7 @@
       "query": "path:\"Loures Library Lore/Notes\"  ",
       "color": {
         "a": 1,
-        "rgb": 60348
+        "rgb": 60316
       }
     },
     {
@@ -69,18 +69,32 @@
         "a": 1,
         "rgb": 3868159
       }
+    },
+    {
+      "query": "path:\"In Game Lore/Characters/Ennemies\"  ",
+      "color": {
+        "a": 1,
+        "rgb": 12162303
+      }
+    },
+    {
+      "query": "path:Other/Maps/ ",
+      "color": {
+        "a": 1,
+        "rgb": 85248
+      }
     }
   ],
-  "collapse-display": true,
+  "collapse-display": false,
   "showArrow": false,
-  "textFadeMultiplier": -0.3,
+  "textFadeMultiplier": -1.3,
   "nodeSizeMultiplier": 1,
   "lineSizeMultiplier": 1,
   "collapse-forces": false,
-  "centerStrength": 0.441045079193177,
-  "repelStrength": 12.8062813049953,
-  "linkStrength": 0.88723433058075,
+  "centerStrength": 0.467036686070123,
+  "repelStrength": 13.6726682008935,
+  "linkStrength": 1,
   "linkDistance": 30,
-  "scale": 0.11660890326942709,
+  "scale": 0.6316045660480784,
   "close": true
 }

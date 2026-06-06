@@ -53,7 +53,7 @@ Your skin is very nicely tanned.
 
 What job was there in Abel?
 > Nothing important. They needed an [[Acolyte]] to identify something there, but [[Audny]] was not available, so they invited me.
-> The funny part, [[Audny]] was here in [[Loures]] visiting that lonely girl in the [[Loures Castle|castle]]! I just went to [[Abel]] escorted by soldiers, identified the object, and had the next couple of days to relax.
+> The funny part, [[Audny]] was here in [[Loures]] visiting that [[Blanchefleur|lonely girl]] in the [[Loures Castle|castle]]! I just went to [[Abel]] escorted by soldiers, identified the object, and had the next couple of days to relax.
 > I really needed it!
 
 So what was it?
@@ -213,7 +213,7 @@ Something strange?
 
 I have what you need. *(a viper's gland)*
 > Good, I know what it is you seek. We saw it when the river brought it, and when it was taken away by your kind.
-> Then I dreamed of [[Matrika]], she told me one of your kind would come after it, and told me what to do. No deity, yours or ours, will guide you to what you pursue.
+> Then I dreamed of [[Danaan|Matrika]], she told me one of your kind would come after it, and told me what to do. No deity, yours or ours, will guide you to what you pursue.
 > You must hear the voice of the gods when they speak in one's dream.
 
 But the boys could not understand the dreams.

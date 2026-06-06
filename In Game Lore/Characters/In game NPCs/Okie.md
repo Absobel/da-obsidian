@@ -19,5 +19,5 @@ Located in: [[Shinewood Forest]] - 22
 > *Enough money*
 > > TODO
 
-
-[[Quest - Andor Daily Kill Quest]]
+"Andor Daily Kill Quest"
+[[Daily Quest - Andor]]
