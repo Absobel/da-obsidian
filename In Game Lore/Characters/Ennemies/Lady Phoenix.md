@@ -1,6 +1,8 @@
 ---
 dg-publish: true
 ---
+TODO: where does it spawn
+
 One of the [[Creants]]
 [[Quest - Lady Phoenix Creant]]
 

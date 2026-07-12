@@ -5,6 +5,7 @@ aliases:
 ---
 Connected to:
 - [[Grass Battle Field]]
+- [[Grass Battle Field1]] (exclusively during [[Event - Law Fragment]])
 - Map:
 	- [[Mileth College Threshold]]
 	- [[Pravat Cave]]

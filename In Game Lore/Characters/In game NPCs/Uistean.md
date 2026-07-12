@@ -1,3 +1,6 @@
+---
+dg-publish: true
+---
 TODO
 
 Mileth College Library

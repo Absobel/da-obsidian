@@ -1,3 +1,6 @@
+---
+dg-publish: true
+---
 Connected to:
 - Map (Suomi side)
 	- [[Undine Field]]

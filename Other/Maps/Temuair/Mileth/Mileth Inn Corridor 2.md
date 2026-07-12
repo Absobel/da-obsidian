@@ -1,3 +1,6 @@
+---
+dg-publish: true
+---
 Connected to:
 - [[Mileth Inn Corridor 1]]
 - [[Mileth Inn Room 6]]

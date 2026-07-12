@@ -1,17 +1,23 @@
 ---
 dg-publish: true
 ---
+TODO: revamp and finish this page
+
 [[Rolan]]
 > You are an [[Aislings|Aisling]]? Oh thank [[Danaan]] you came. You must have heard my dreams. Every night it is the same. [[Glioca]], [[Cail]], [[Ceannlaidir]] and [[Luathas]] stand on one side, [[Gramail]], [[Deoch]], [[Fiosachd]], and [[Sgrios]] on the other side. And they're all wearing hats! It is so silly. They keep arguing between themselves, sometimes they talk to me, but I can't understand what they are saying! I can't stand it anymore, every night, every night... Please, [[Aislings|Aisling]], find out where this dream comes from, and help me get rid of it. Maybe the old books in [[Loures]] say something, but the guards did not let me in for some reason...
 
 
 [[Blaise]]
+"Gods and hats"
 > Ssshhh!! Quiet. You are here to help that boy in Abel, right?
-
-Yes
-> Don't be so loud. We received orders not to ever touch the subject, and the guards make sure the orders are followed.
+> 
+> "No, what boy?"
+> TODO
 
 ///// PATH 1 //////
+
+> "Yes!"
+> > Don't be so loud. We received orders not to ever touch the subject, and the guards make sure the orders are followed.
 
 Do you know anything about the boy's dream?
 > Not much. I remember seeing a book, long ago, where an old man wrote about having dreams similar to that boy's. But before I could look at it again, the soldiers took it away. I'm sorry, I cannot help you.
@@ -21,20 +27,26 @@ Why is the subject forbidden?
 
 ///// PATH 2 /////
 
-Orders?
-> Yes, from Jean himself. He said Loures cannot defy the wishes of four Gods. I wonder what he meant by that.
+"Yes!"
+ > Do not be so loud, then. We received orders not to ever touch the subject, but i did some research and found something.
 
-What did you find?
-> Many generations ago, an old man had dreams similar to that boy's. No one took him seriously, but he kept records of those. One night, he understood what one of the Gods was saying.
+> "Orders?"
+> > Yes, from Jean himself. He said [[Loures]] cannot defy the wishes of four Gods. I wonder what he meant by that.
+> *returns to choice*
+>
+> "What did you find?"
+> > Many generations ago, an old man had dreams similar to that boy's. No one took him seriously, but he kept records of those. One night, he understood what one of the Gods was saying.
 
-What was said?
-> It was something like this... "I still think they can have it, but I will agree to wait until a great trial is put upon them." That was all he understood. And he died not long after, so nothing else was recorded.
-
-Which god?
-> It was [[Ceannlaidir]] in the man's dream.
-
-Can I see the records?
-> I am afraid not. The guards took it away not long after I was done with it. If you need more information, you might want to speak with one to that God.
+> "What was said?"
+> > It was something like this... "I still think they can have it, but I will agree to wait until a great trial is put upon them." That was all he understood. And he died not long after, so nothing else was recorded.
+> 
+> "Which god?"
+> > It was [[Ceannlaidir]] in the man's dream.
+> *returns to choice*
+> 
+> "Can I see the records?"
+>  > I am afraid not. The guards took it away not long after I was done with it. If you need more information, you might want to speak with one to that God.
+>  *returns to choice*
 
 /////////////////
 
@@ -319,3 +331,7 @@ Sorry, I am sick of this story already.
 
 No
 d
+
+TODO
+
+////// PATH B ///////

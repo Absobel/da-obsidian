@@ -26,7 +26,7 @@ Places:
 	- [[Mileth]]
 	- [[Piet]]
 	- [[Loures]]
-	- [[Blackstar Village (Map)]]
+	- [[Blackstar Village]]
 	- [[Oren Island]]
 	- [[Rucesion]]
 	- [[Undine]]

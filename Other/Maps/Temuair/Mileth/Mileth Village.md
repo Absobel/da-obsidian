@@ -1,3 +1,6 @@
+---
+dg-publish: true
+---
 For the lore entry, see [[Mileth]]
 
 Connected to:

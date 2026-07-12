@@ -4,25 +4,11 @@
     "type": "split",
     "children": [
       {
-        "id": "6f9bee1e966347c1",
+        "id": "4d121067591a5d8a",
         "type": "tabs",
         "children": [
           {
-            "id": "e05f3a128e2ff78d",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "In Game Lore/Quests/Event/May/Event - The Entreaty Aftermath.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "Event - The Entreaty Aftermath"
-            }
-          },
-          {
-            "id": "e0e7b9902511e799",
+            "id": "b3484e551c883028",
             "type": "leaf",
             "state": {
               "type": "graph",
@@ -31,8 +17,7 @@
               "title": "Graph view"
             }
           }
-        ],
-        "currentTab": 1
+        ]
       }
     ],
     "direction": "vertical"
@@ -123,12 +108,11 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "In Game Lore/Places/Temuair/Dubhaim Castle/Dubhaim Castle.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               },
               "icon": "links-going-out",
-              "title": "Outgoing links from Dubhaim Castle"
+              "title": "Outgoing links"
             }
           },
           {
@@ -137,25 +121,12 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "In Game Lore/Places/Temuair/Dubhaim Castle/Dubhaim Castle.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
               },
               "icon": "lucide-list",
-              "title": "Outline of Dubhaim Castle"
-            }
-          },
-          {
-            "id": "1b4e692f3649826d",
-            "type": "leaf",
-            "state": {
-              "type": "footnotes",
-              "state": {
-                "file": "In Game Lore/Places/Temuair/Dubhaim Castle/Dubhaim Castle.md"
-              },
-              "icon": "lucide-ghost",
-              "title": "footnotes"
+              "title": "Outline"
             }
           },
           {
@@ -187,7 +158,8 @@
               "title": "All properties"
             }
           }
-        ]
+        ],
+        "currentTab": 2
       }
     ],
     "direction": "horizontal",
@@ -200,59 +172,59 @@
       "switcher:Open quick switcher": false,
       "command-palette:Open command palette": false,
       "graph:Open graph view": false,
-      "canvas:Create new canvas": false,
+      "canvas:Create new canvas": true,
       "templates:Insert template": false,
       "omnisearch:Omnisearch": false,
-      "digitalgarden:Digital Garden Publication Center": false
+      "digitalgarden:Digital Garden Publication Center": false,
+      "vault-full-statistics:Open vault statistics": false
     }
   },
-  "active": "e0e7b9902511e799",
+  "active": "b3484e551c883028",
   "lastOpenFiles": [
-    "In Game Lore/Quests/Event/May/Event - The Entreaty Aftermath.md",
-    "In Game Lore/Characters/Gods/Temuair/Deoch.md",
-    "In Game Lore/Spells/dia aifreann.md",
-    "In Game Lore/Characters/Gods/Temuair/Gods of Temuair.md",
-    "In Game Lore/Characters/In game NPCs/Gigean.md",
-    "Other/Maps/Temuair/Abel/Abel Port Way.md",
     "In Game Lore/Places/Temuair/Temuair.md",
-    "Other/Maps/Temuair/Mileth/Mileth College/Mileth College (Map).md",
-    "In Game Lore/Quests/Quest - Reincarnation.md",
-    "In Game Lore/Quests/Quest - Lady Phoenix Creant.md",
-    "In Game Lore/Characters/In game NPCs/Wizard/Marlin.md",
-    "In Game Lore/Texts/History of Temuair.md",
-    "In Game Lore/Texts/LL Lore Mentioned In Game/Veneficus, \"History of the Academie Arcanus\".md",
-    "In Game Lore/Texts/Temuair Timeline.md",
-    "In Game Lore/Characters/In game NPCs/Uistean.md",
-    "In Game Lore/Quests/Event/May",
-    "In Game Lore/Characters/In game NPCs/Archetypes/Black Magic Master/Hadrian.md",
-    "In Game Lore/Texts/Hairstyle Book.md",
-    "Other/Maps/Temuair/Undine/Undine Village.md",
-    "Other/Maps/Temuair/Mileth/Mileth Crypt/Gigean's Dwelling.md",
-    "In Game Lore/Quests/Quest - Pentagram.md",
-    "In Game Lore/Characters/In game NPCs/Archetypes/Black Magic Master/Kiril.md",
+    "In Game Lore/Places/Medenia/Medenia.md",
+    "Other/Assets/Medenia.png",
+    "In Game Lore/Places/Medenia",
+    "Deoch Era.md",
+    "In Game Lore/Characters/In game NPCs/Gridak.md",
+    "In Game Lore/Quests/Quest - Tauren Creant.md",
+    "In Game Lore/Characters/Ennemies/Tauren.md",
+    "In Game Lore/Characters/Ennemies/Lady Phoenix.md",
+    "In Game Lore/Characters/Ennemies/General Prugar.md",
+    "In Game Lore/Characters/Ennemies/Kelberoth.md",
+    "In Game Lore/Characters/Ennemies/Earth Hydraco.md",
+    "In Game Lore/Characters/In game NPCs/Ridush.md",
     "In Game Lore/Quests/Quest - Danaan Consecration.md",
-    "In Game Lore/To sort/dia aiseirighadh.md",
-    "In Game Lore/Characters/In game NPCs/Gans.md",
-    "In Game Lore/Quests/Quest - Soldier of the Goblin War.md",
-    "In Game Lore/Quests/Quest - Arsaidh Aon.md",
-    "Other/Maps/Temuair/Untitled",
-    "Other/Maps/Temuair/House macabre",
-    "Other/Maps/Temuair/East Woodlands",
-    "Other/Maps/Temuair/Dubhaim Castle",
-    "In Game Lore/Places/Temuair/Cities/Oren",
-    "Other/Maps/Temuair",
-    "Other/Maps/Temuair/Abel",
-    "Other/Maps",
-    "In Game Lore/Untitled",
+    "In Game Lore/Quests/Quest - Eingren Manor.md",
+    "In Game Lore/Quests/Quest - Lady Phoenix Creant.md",
+    "In Game Lore/Characters/In game NPCs/Rowena.md",
+    "In Game Lore/Characters/In game NPCs/Hogor.md",
+    "In Game Lore/Places/Temuair/Others/Hogar.md",
+    "In Game Lore/Places/Temuair/Others",
+    "In Game Lore/Characters/In game NPCs/Not Alive/Kelb Stones/IceStone1.md",
+    "In Game Lore/Characters/In game NPCs/Not Alive/Kelb Stones/IceStone2.md",
+    "In Game Lore/Characters/In game NPCs/Not Alive/Kelb Stones",
+    "In Game Lore/Characters/In game NPCs/Not Alive/Kelb Stones/IceStone9.md",
+    "In Game Lore/Characters/In game NPCs/Not Alive/Kelb Stones/IceStone8.md",
+    "In Game Lore/Characters/In game NPCs/Not Alive/Kelb Stones/IceStone5.md",
+    "In Game Lore/Characters/In game NPCs/Not Alive/Kelb Stones/IceStone4.md",
+    "In Game Lore/Characters/In game NPCs/Not Alive/Kelb Stones/IceStone3.md",
+    "In Game Lore/Characters/In game NPCs/Not Alive/Kelb Stones/IceStone7.md",
+    "In Game Lore/Characters/In game NPCs/Untitled",
+    "Untitled.canvas",
+    "Other/Maps/Other/Unknown Depths/M'Lady",
+    "Other/Maps/Other/Unknown Depths",
+    "Other/Assets/Pasted image 20260702193759.png",
+    "Other/Assets/Pasted image 20260701204519.png",
+    "Other/Maps/Temuair/Grass Fields",
+    "Other/Maps/Other/Passenger Ship",
+    "Other/Maps/Other",
+    "In Game Lore/To sort/Species",
     "Other/Assets/Gigean.png",
     "Other/Assets/Morrigu dwarf.png",
     "Other/Assets/Kalliope.png",
     "Pasted image 20251017041809.png",
     "Other/Assets/Oren Ruins Gateway Portal.png",
-    "Other/Assets/Oren Ruins Gateway2 Portal.png",
-    "Other/Assets/Qaeli.png",
-    "Other/Assets/Dealos.png",
-    "Pasted image 20251014040341.png",
-    "Other/Assets/Piet Empty Room 1.png"
+    "Other/Assets/Oren Ruins Gateway2 Portal.png"
   ]
 }

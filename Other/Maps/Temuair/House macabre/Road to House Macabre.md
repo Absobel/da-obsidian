@@ -1,3 +1,6 @@
+---
+dg-publish: true
+---
 Connected to:
 - [[House Macabre Yard 1]]
 - [[Count Macabre Yard]] - open when:

@@ -1,7 +1,7 @@
 ---
 dg-publish: true
 ---
-**Connected to:
+Connected to:
 - [[Aosda Prayer Ground at Kadath]]
 
 NPCs:

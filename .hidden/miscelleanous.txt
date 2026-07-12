@@ -1,0 +1,51 @@
+Packets:
+
+Deoch fun:
+< 30 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 05 44 65 6F 63 68 02 00 41 69 73 6C 69 6E 67 2C 20 77 68 61 74 20 74 68 65 20 66 75 63 6B 2E
+
+Deposit Item
+> 39 01 00 00 XX XX 00 43
+
+------------------------
+
+characters:
+
+Absobel : main Miest
+Absoble : 11 priest (mouseferatu wedding thing)
+Absoebl : XXX
+Absoelb : 11 rogue
+Absolbe : Monk 99 boosted
+Absoleb : Wizard 89 boosted necromancer
+
+Absboel : 6 warrior
+
+------------------------
+
+Money spent:
+
+5x10 subscription
+2x10 selling reg code
+1x30 kruna code
+Total: 100
+
+------------------------
+
+Absolbe inventory:
+- AB60, AB90+ equipment
+- 1 Kanna Metal Necklace
+- 5 Red Tonic
+- 40 Red Extonic
+- 1 Blue Tonic
+- 1 Green Tonic
+- 2 Green Hitonic
+- 1 Green Extonic
+- 4 Aqua Stone
+- 1 Wind Stone
+- 20 Hwarone Helmet Upgrade Plan
+- 43 wizard skull
+- 37 priest skull
+- 30 monk skull
+- 32 rogue skull
+- 25 warrior skull
+- 5 each frog meat
+- veltain hammer

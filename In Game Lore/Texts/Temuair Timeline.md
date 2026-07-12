@@ -27,13 +27,13 @@ Grinneal 22000? - Mundane work with little progress
 ### [[Fifth Aeon]] - Discovery
 *Grinneal 26900 - 32092*
 
-Grinneal 26900 - Discovery of the four [[elements]]. Re-discovery of [[First Aosda|Aosda]] civilization ~={orange}(so beginning of [[Second Aosda]])=~
+Grinneal 26900 - Discovery of the four [[Elements]]. Re-discovery of [[First Aosda|Aosda]] civilization ~={orange}(so beginning of [[Second Aosda]])=~
 
 ## [[Danaan Era]]
 ### [[Sixth Aeon]] - Purity
 *Danaan 1 - 1101*
 
-Grinneal 32092 - The appearance of the [[tuatha de danaan]]. The beginning of [[Danaan]] dating
+Grinneal 32092 - The appearance of the [[Tuatha de Danaan]]. The beginning of [[Danaan]] dating
 Danaan 1 - The appearance of the *tuatha de danann*. The *[[The First Magic|first magic]]*. The *[[The first of elemental dance|first of elemental dance]]* ~={orange}(They are in italics, that sounds like some real things)=~
 Danaan 102 - The rise of [[Hy-brasyl]]. The world is dubbed '[[Temuair]]' in the tuatha's tongue ("Earth-Sea")
 Danaan 929 - The disappearance of [[Second Aosda|Aosda]]

@@ -8,7 +8,7 @@ Written by [[Dar]], Dark [[Wizard]] of [[Mileth]]
 > An element is not only a physical manifestation. It is spiritual and emotional. [[Fire|Srad]] feels exciting. [[Wind|Athar]] feels analytical. [[Earth|Creag]] feels stable. [[Water|Sal]] feels empathic and engrossing.
 
 History
-> In the olden days of [[Hy-brasyl]], the [[tuatha de danaan]], 'Children of the Goddess of Light', danced with the elements. The elements enveloped mortals and existed in harmony. The tuatha learned to harness the elements. From this, the magic we know and wield sprang.
+> In the olden days of [[Hy-brasyl]], the [[Tuatha de Danaan]], 'Children of the Goddess of Light', danced with the elements. The elements enveloped mortals and existed in harmony. The tuatha learned to harness the elements. From this, the magic we know and wield sprang.
 
 [[Fire|srad]]
 > Srad

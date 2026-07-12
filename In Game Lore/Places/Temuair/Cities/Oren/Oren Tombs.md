@@ -1,3 +1,6 @@
+---
+dg-publish: true
+---
 In the Royal Tomb chamber (map: [[Oren Royal Tomb]])
 
 Tomb names, right to left, up to down

@@ -1,3 +1,6 @@
+---
+dg-publish: true
+---
 For the lore entry, see [[Abel]]
 
 Connected to:

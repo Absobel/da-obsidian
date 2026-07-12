@@ -1,31 +1,29 @@
+---
+dg-publish: false
+---
 #ignore
 ### Things to do:
+- Parcels and mails sent with pigeons, or seagulls (from quest unknown depths)
 - jean top of loures castle
 	spider silk
 	centipede gland
 	viper's gland
 	mantis' eye
 
-- note things from botany book loures castle library
+![[Pasted image 20260701204519.png]]
+![[Pasted image 20260702193759.png]]
+
 - read heart of fire quest
 
 Historian to ask questions to : Ramanayan / Merisa
 
-Tell some priests about the lover's garden and blossom of betrayal and Glioca's statue
-
 Ideas things to say to write :
 - bind video : passion creates sparks
 - GMs place in the world
-- Aosda ?
 - Emerald Dawn (Luathas Aosdan tellng the guy to take control of the Knights)
 
 Mass ideas :
-- enemies/oposites like really enemies?
-- Decoh/Gramail hp mana
-- "That is true. Four gods - [[Fiosachd]], [[Gramail]], [[Deoch]] and [[Sgrios]] - did not want to simply hand them freely to the [[Aislings]]. They wanted proof of their loyalty to [[Light]]." — [[Dreamer]]
-	- Why?
-- Knowledge through exploration, knowledge through books
-- Aisling = dream
+- Deoch link with ennemies
 
 /////////
 

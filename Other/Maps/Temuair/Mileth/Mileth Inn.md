@@ -1,3 +1,6 @@
+---
+dg-publish: true
+---
 Connected to:
 - [[Mileth Village]]
 - [[Mileth Inn Corridor 1]]

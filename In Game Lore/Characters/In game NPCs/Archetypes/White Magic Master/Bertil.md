@@ -74,6 +74,9 @@ How to collect any herb
 "Village Lore"
 [[Awards]]
 
+"Priest Master Item"
+[[Quest - Mastering]]
+
 "Special Delivery"
 TODO : some quest
 If no quest

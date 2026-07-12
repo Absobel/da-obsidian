@@ -1,3 +1,6 @@
+---
+dg-publish: true
+---
 Dark College 1
 
 [[Uistean]]
