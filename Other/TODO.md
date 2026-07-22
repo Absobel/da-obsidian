@@ -13,23 +13,33 @@ dg-publish: false
 ![[Pasted image 20260701204519.png]]
 ![[Pasted image 20260702193759.png]]
 
-- read heart of fire quest
-
-Historian to ask questions to : Ramanayan / Merisa
-
 Ideas things to say to write :
-- bind video : passion creates sparks
 - GMs place in the world
 - Emerald Dawn (Luathas Aosdan tellng the guy to take control of the Knights)
 
-Mass ideas :
-- Deoch link with ennemies
+Ruc event by law
 
 /////////
 
 
 - Hy-brasyl actually drowning vs Hy-brasyl on the continent but floods receeded
 - Kadath actually north vs not (or not anymore)
+
+
+```dataview
+TABLE length(rows) AS "mentions"
+FLATTEN file.outlinks AS "outlink"
+WHERE
+    !outlink.file
+    AND !endswith(meta(outlink).path, ".svg")
+    AND !endswith(meta(outlink).path, ".png")
+    AND !endswith(meta(outlink).path, ".jpg")
+GROUP BY link(meta(outlink).path) AS "note"
+WHERE length(rows) >= 5
+SORT length(rows) DESC
+LIMIT 50
+```
+
 
 
 

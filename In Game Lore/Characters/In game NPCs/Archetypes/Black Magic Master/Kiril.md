@@ -25,6 +25,7 @@ Buy
 
 
 [[Ascension]] legend:
+TODO: check level requirement
 > I unearthed an ancient [[Aosda|Aosdic]] scroll, which [[Torgny]], great [[Dwarves|dwarf]] below, had given to me. It reads: 
 > 
 > (See [[Aosdic scroll about Ascension]])

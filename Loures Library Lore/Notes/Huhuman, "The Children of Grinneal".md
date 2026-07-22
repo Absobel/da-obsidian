@@ -1,6 +1,10 @@
 ---
 dg-publish: true
 ---
+[Link to the original work]([https://novus-imperia.com/college/his/aeife_grinneal.html](https://novus-imperia.com/college/his/huhuman_grinneal.html))
+
+---
+
 References :
 - [[Temuair Timeline]]
 - [[Aeife, "Grinneal - Beginning"]]

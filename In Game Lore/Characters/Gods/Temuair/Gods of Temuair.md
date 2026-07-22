@@ -31,3 +31,9 @@ dg-publish: true
 ![[Octagram.svg]]
 
 > Each God is the head of a particular trinity. Their allies are the lesser members of the trinity. As the faith in the god, its allies grows, the strength of the god's influence grows. As the faith of the god's enemies grows, the god's influence wanes. The power of a priest is dependent on the god's influence. Faith grows with the initiate worshipers.
+
+
+——— Loures Library ———
+
+According to [[Napie, "Shadows of Aosda"]]:
+- Interestingly enough, the portal to [[Kadath]] seemingly needed to be in the form of an octagram

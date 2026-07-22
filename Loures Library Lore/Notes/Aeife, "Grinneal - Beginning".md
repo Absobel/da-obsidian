@@ -1,6 +1,9 @@
 ---
 dg-publish: true
 ---
+[Link to the original work](https://novus-imperia.com/college/his/aeife_grinneal.html)
+[Candle  link](https://github.com/eriscorp/candle/blob/main/History/Aeife-Grinneal-Beginning.md)
+
 Depicts the first five [[Temuair Timeline|Aeons]] of [[Temuair|Temuairian]] Gnosis.
 
 Accumulated from:

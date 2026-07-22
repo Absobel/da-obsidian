@@ -1,7 +1,13 @@
 ---
 dg-publish: true
 ---
- ## The Book of the Black Cow
+[Link to the original](https://novus-imperia.com/college/his/maerista_blackcow.html)
+[Candle link](https://github.com/eriscorp/candle/blob/main/History/Maerista-Book-Of-The-Black-Cow.md)
+Written by [[Maerista Lorneau]]
+
+---
+ 
+ ## The Book of the Black Cow
 
 [[First Aosda|Aosdan]] Mythology of the [[Second Aeon|2nd Aeon]]
 

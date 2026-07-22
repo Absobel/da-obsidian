@@ -1,6 +1,8 @@
 ---
 dg-publish: true
 ---
+For the lore entry, see: [[Rucesion]]
+
 Connected to:
 - [[Rucesion Village Way]]
 - Buildings:

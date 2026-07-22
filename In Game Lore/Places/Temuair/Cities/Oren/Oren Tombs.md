@@ -13,7 +13,7 @@ Tomb names, right to left, up to down
 - King [[Mael]]
 - King [[Adomnan]]
 - King [[Riagail]]
-- King [[Cinaed]]
+- King [[Cinaed (King)|Cinaed]]
 - [[Donal Oaren]], the great explorer
 	- You rummage through the casket and see many scrolls.
 	  You find the scroll that you need, '[[The Path to Feasgar]]' 
